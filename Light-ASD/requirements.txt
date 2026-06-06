@@ -1,0 +1,24 @@
+# ── Light-ASD dependencies (Python 3.12) ───────────────────────────────
+# Light-ASD is built on top of TalkNet-ASD and uses the SAME environment.
+# Install this once into the shared venv (../env) — it also covers TalkNet-ASD.
+#
+#   py -3.12 -m venv ../env
+#   ../env/Scripts/python.exe -m pip install -r requirements.txt
+#
+# The CUDA build of PyTorch is pulled from the official PyTorch index below.
+# For CPU-only, drop the +cu121 pins and the --extra-index-url line.
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.9.0
+opencv-python==4.11.0.86
+python_speech_features==0.6
+scenedetect==0.6.0.3
+pandas==2.3.3
+tqdm==4.68.1
+gdown==6.1.0

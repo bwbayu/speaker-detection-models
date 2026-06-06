@@ -1,0 +1,25 @@
+# ── VSDLM dependencies (Python 3.11) ───────────────────────────────────
+# PRIMARY method is `uv sync` (uses pyproject.toml + uv.lock for an exact,
+# locked environment). This requirements.txt is provided as an alternative
+# for a plain pip/venv setup:
+#
+#   py -3.11 -m venv .venv
+#   .venv/Scripts/python.exe -m pip install -r requirements.txt
+#
+# Inference runs on the GPU via onnxruntime-gpu (CUDA 12 + cuDNN 9 DLLs must be
+# on PATH — see the README). torch here is CPU-only and only a transitive need.
+
+matplotlib==3.10.7
+mediapipe==0.10.21
+numpy==1.26.4
+onnx==1.19.0
+onnxruntime-gpu==1.23.0
+opencv-python==4.11.0.86
+pandas==2.3.3
+tqdm==4.67.1
+torch==2.5.1
+torchvision==0.20.1
+tensorboard==2.17.1
+onnxsim==0.4.30
+sit4onnx==1.0.10
+sympy>=1.13.1,<1.14

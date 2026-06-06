@@ -1,0 +1,64 @@
+# ─────────────────────────────────────────────────────────────
+# Python environments (recreate via the README — do NOT commit)
+# ─────────────────────────────────────────────────────────────
+env/
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# ─────────────────────────────────────────────────────────────
+# Model weights / binaries (download per the README — too large for git)
+#   S3FD sfd_face.pth (~90MB), TalkSet model (~63MB), VSDLM *.onnx (~46MB),
+#   Light-ASD weight/*.model, dlib *.dat, Keras *.h5
+# ─────────────────────────────────────────────────────────────
+*.onnx
+*.model
+*.pth
+*.h5
+*.dat
+*.bz2
+
+# ─────────────────────────────────────────────────────────────
+# Media: input videos and all annotated outputs
+# ─────────────────────────────────────────────────────────────
+*.mp4
+*.avi
+*.mov
+*.mpg
+*.mpeg
+*.mkv
+*.wav
+
+# ─────────────────────────────────────────────────────────────
+# Per-run working / output directories
+# ─────────────────────────────────────────────────────────────
+Light-ASD/demo/
+TalkNet-ASD/demo/
+VSDLM/output/
+VSDLM/output*.mp4
+VSDLM/vsdlm_*_out.mp4
+
+# ─────────────────────────────────────────────────────────────
+# Logs, CSVs, extracted frames / verification artifacts
+# ─────────────────────────────────────────────────────────────
+*.log
+*.csv
+*.png
+*.jpg
+*.jpeg
+
+# ─────────────────────────────────────────────────────────────
+# Project / tooling metadata (not needed to run the models)
+# ─────────────────────────────────────────────────────────────
+.claude/
+.env
+
+# ─────────────────────────────────────────────────────────────
+# OS / editor cruft
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
